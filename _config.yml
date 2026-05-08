@@ -1,8 +1,8 @@
 # Site basics
 locale: en
-url: "https://jessezhou-1.github.io"
-baseurl: "/gsc-website"
-repository: "JesseZhou-1/gsc-website"
+url: "https://ucsocgsc.github.io"
+baseurl: ""
+repository: "ucsocgsc/ucsocgsc.github.io"
 title: "Society for Social Research (Graduate Student Council)"
 masthead_title: "Society for Social Research"
 
