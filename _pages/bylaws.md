@@ -4,7 +4,7 @@ title: Bylaws
 permalink: /bylaws/
 ---
 
-This page displays the April 2026 working bylaws draft directly on the website.
+This page displays the April 15, 2026 working bylaws draft directly on the website.
 
 ## University of Chicago Sociology Graduate Student Council Bylaws (Draft)
 
@@ -68,7 +68,7 @@ The primary goal of the Co-Chairs is to improve transparent communication and co
 The primary goal of the Finance and Operations team is to intentionally utilize all available graduate student funds toward student-run events and initiatives. Responsibilities include:
 
 1. Tracking the Grad Council budget.
-2. Serving as liaisons with the Dean of Students office regarding GSSAC funds and departmental administrators regarding internal funds.
+2. Serving as liaisons with the Dean of Students office regarding SSGSAC funds and departmental administrators regarding internal funds.
 3. Managing the election process.
 4. Taking meeting minutes during board and all-student meetings.
 5. Stocking the lounge snacks and supplies.
@@ -176,7 +176,13 @@ Elections will occur by the end of Spring Quarter (June), with nominations circu
 ### Article VIII. Finances
 
 General:
-The Grad Council has funds allocated by GSSAC and the Department to carry out its duties. This budget shall be managed by the Finance Chair with oversight from the Co-Chairs.
+The Grad Council has funds allocated by SSGSAC and the Department to carry out its duties. This budget shall be managed by the Finance Chairs with oversight from the Co-Chairs. The Finance Chairs track and manage the overall Graduate Council budget in relation to four key areas of spending: the Graduate Student Lounge, social events, professional development events, and events related to the operations of the Graduate Council (for example, all-students meetings).
+
+Quarterly, the Finance Chairs share an update with the graduate student body of the Sociology department on the state of Graduate Council funds. The Finance Chairs also manage two platforms for funding requests from the graduate student body and Activities Chairs related to event planning and lounge items.
+
+Once they receive a request through one of these platforms, one or both Finance Co-Chairs submit a request to either the Department or SSGSAC with information on the event date, the estimated number of students, the requested amount, and any other necessary details. Once the funding request has been approved, the Finance Chairs coordinate the purchase of catering or other necessary items. If needed, the Finance Chairs also provide receipts or reimbursement requests to the Department or SSGSAC, including a record of who attended the event if funded by the Department.
+
+The Finance Chairs also procure items for the Graduate Student Lounge based on requests made through the platform or identified need. The Finance Chairs also work with the Spring/Fall Institute to coordinate how much money can and should be set aside from the budget toward the conference, managing any purchases related to the conference.
 
 Dues:
 The Grad Council shall not collect any dues from members.
